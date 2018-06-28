@@ -22,3 +22,7 @@ moving average of packet inter-arrival times
 > If a network has exhibited recent packet loss, the encoder
 can start encoding new frames in a way that depends
 only on an older state that the receiver has acknowledged,
+
+> without the “grace period”, underestimates the network
+capacity and sends low-quality, low-bitrate video.
+
