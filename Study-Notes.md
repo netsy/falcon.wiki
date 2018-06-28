@@ -18,3 +18,7 @@ order to bracket the available capacity.
 >The receiver treats the incoming packets as a packet
 train to probe the network and maintains a
 moving average of packet inter-arrival times
+
+> If a network has exhibited recent packet loss, the encoder
+can start encoding new frames in a way that depends
+only on an older state that the receiver has acknowledged,
