@@ -18,6 +18,8 @@
 
 # Error control
 1. Sliding Window Random Linear Code (RLC) Forward Erasure Correction (FEC) Schemes for FECFRAME 2018
+1. Sliding Window Random Linear Code (RLC) Forward Erasure Correction (FEC) Schemes for QUIC 2018
+1. Coding for QUIC 2018
 1. Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach 2017
 1. Tetrys, an on-the-fly network coding protocol 2015
 1. On-the-fly erasure coding for real-time video applications 2010
