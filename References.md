@@ -23,3 +23,9 @@
 1. Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach 2017
 1. Tetrys, an on-the-fly network coding protocol 2015
 1. On-the-fly erasure coding for real-time video applications 2010
+
+# Evaluation
+1. Modeling Video Traffic Sources for RMCAT Evaluations 2018
+
+# Misc
+1. Congestion Control and Codec interactions in RTP Applications 2016
