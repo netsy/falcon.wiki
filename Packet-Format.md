@@ -16,7 +16,10 @@
    (U)norder: 1 bit
 
 * Stream ID: 3 bit
-* 
+* Drop Flags: 1 bit
+* Drop Sequence Number: 5 bit
+* Reserved: 1 bit
+* Fragment Sequence Number: 16 bits
 
 # REPAIR packet
 
