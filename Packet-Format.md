@@ -7,7 +7,7 @@ Sequence Number increases by one with every packet sent
 
 * Packet Type: 3 bits (unsigned integer) 
 
-# DATA packet
+# Data packet
 
 * Packet Sequence Number: 32 bits (unsigned integer)
 
@@ -27,7 +27,7 @@ Sequence Number increases by one with every packet sent
 * Reserved: 3 bit
 * Fragment Sequence Number: 32 bits
 
-# REPAIR packet
+# Repair packet
 * Packet Sequence Number: 32 bits (unsigned integer)
 
 * Timestamp: 16 bits (unsigned integer)
@@ -37,9 +37,11 @@ Sequence Number increases by one with every packet sent
 * Reserved: 1 bit
 * ESI of First Source Symbol in the encoding window, FSS_ESI: 32 bits
 
-# ACK packet
+# Ack packet
 * Packet Sequence Number: 32 bits (unsigned integer)
 
 * Timestamp: 16 bits (unsigned integer)
 
 * Packet Type: 3 bits (unsigned integer) 
+
+# DataAck packet
