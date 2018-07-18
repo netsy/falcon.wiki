@@ -23,8 +23,8 @@ Sequence Number increases by one with every packet sent
 
 * Stream ID: 3 bit
 * Drop Flags: 1 bit
-* Drop Sequence Number: 4 bit
-* Reserved: 3 bit
+* Drop Sequence Number: 5 bit
+* Reserved: 2 bit
 * Fragment Sequence Number: 32 bits
 
 # Repair packet
