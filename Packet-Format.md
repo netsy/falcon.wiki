@@ -44,7 +44,8 @@ Sequence Number increases by one with every packet sent
 
 * Packet Type: 3 bits (unsigned integer) 
 * Reserved: 3 bits 
-* Elapsed Time: 10 bits (unsigned integer) 
+
+* ACK Delay: 10 bits (unsigned integer) 
 
 * Acknowledgement Number: 32 bits (unsigned integer) 
 
