@@ -1,4 +1,5 @@
 # Protocols
+1. Mixer FTL: UDP/RTP with NACK and initial speed test
 1. [salsify](https://snr.stanford.edu/salsify/): Jointly controls a video codec and a network transport protocol
 1. [QUIC](https://docs.google.com/document/d/1RNHkx_VvKWyWg6Lr8SZ-saqsQx7rFV-ev2jRFUoVD34/mobilebasic): 
 1. [Secure Reliable Transport (SRT)](https://github.com/Haivision/srt): UDT + FEC
