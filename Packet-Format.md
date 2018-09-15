@@ -25,7 +25,7 @@
 * Drop Flags: 1 bit
 * Reserved: 2 bit
 * Drop Sequence Number: 5 bit
-* Fragment Sequence Number: 32 bits
+* Chunk Sequence Number: 32 bits
 
 # Repair packet
 * Packet Sequence Number: 32 bits (unsigned integer)
