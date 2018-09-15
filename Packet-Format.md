@@ -1,7 +1,7 @@
 # Common Header
 * Packet Sequence Number: 32 bits (unsigned integer)
 
-Sequence Number increases by one with every packet sent
+  Sequence Number increases by one with every packet sent
 
 * Timestamp: 16 bits (unsigned integer)
 
