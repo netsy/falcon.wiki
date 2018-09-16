@@ -26,6 +26,7 @@
 1. Tetrys, an On-the-Fly Network Coding protocol 2018
 1. Coding for QUIC 2018
 1. Caterpillar RLNC (CRLNC): A Practical Finite Sliding Window RLNC Approach 2017
+1. When On-the-Fly Erasure Code Makes Late Video Decoding Happen 2015
 1. Tetrys, an on-the-fly network coding protocol 2015
 1. On-the-fly erasure coding for real-time video applications 2010
 
